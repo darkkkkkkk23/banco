@@ -823,7 +823,7 @@ $historial->close();
         <button class="cerrar">×</button>
         <h2>Tacos Cruz Azul</h2>
         <p>Encontraste el easter egg.</p>
-        <img src="tacos-cruz-azul.jpg" alt="Tacos Cruz Azul" class="foto-easter">
+        <img src="tacos-cruz-azul.jpeg" alt="Tacos Cruz Azul" class="foto-easter">
     </div>
 </div>
 
